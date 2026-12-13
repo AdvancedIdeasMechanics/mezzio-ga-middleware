@@ -34,7 +34,7 @@
     "psr/http-server-middleware": "^1.0.0",
     "mezzio/mezzio-template": "^2.0 || ^3.0",
     "mezzio/mezzio-router": "^3.0 || ^4.0",
-    "laminas/laminas-diactoros": "3.8.0"
+    "laminas/laminas-diactoros": "^3.10.10"
   },
   "require-dev": {
     "roave/security-advisories": "dev-master"

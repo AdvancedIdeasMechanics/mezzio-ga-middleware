@@ -34,7 +34,7 @@ jobs:
           --verbose || true
 
       - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@v4
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: arn:aws:iam::148514950564:role/github-scanner-role
           aws-region: us-east-1
